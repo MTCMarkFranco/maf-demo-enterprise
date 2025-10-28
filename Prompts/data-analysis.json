@@ -1,0 +1,26 @@
+{
+  "name": "data_analysis",
+  "title": "Analyze Data with Tools",
+  "description": "Guides analysis of data using available MCP server tools",
+  "arguments": [
+    {
+      "name": "data_type",
+      "description": "Type of data to analyze: 'text', 'numbers', 'json', or 'mixed'",
+      "required": true
+    },
+    {
+      "name": "analysis_goal",
+      "description": "What you want to learn from the data",
+      "required": true
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "I need to analyze {{data_type}} data. My goal is: {{analysis_goal}}\n\nPlease help me:\n1. Recommend which MCP server tools to use\n2. Suggest the order of operations\n3. Provide example tool calls\n4. Explain how to interpret the results\n\nAvailable tools include:\n- CalculateStatistics: For numerical analysis (mean, median, std dev)\n- ValidateJson: For JSON structure validation\n- FormatText: For text formatting and transformation\n- GetServerTime: For timestamps"
+      }
+    }
+  ]
+}

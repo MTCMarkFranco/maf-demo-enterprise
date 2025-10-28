@@ -1,0 +1,104 @@
+### Test MCP Prompts/List
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "prompts/list"
+}
+
+### Test MCP Prompts/Get - Server Analysis (no arguments)
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetServerAnalysisPrompt"
+  }
+}
+
+### Test MCP Prompts/Get - Server Analysis (with focus)
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetServerAnalysisPrompt",
+    "arguments": {
+      "focus": "errors"
+    }
+  }
+}
+
+### Test MCP Prompts/Get - Troubleshooting Guide
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetTroubleshootingGuidePrompt",
+    "arguments": {
+      "symptom": "slow response times"
+    }
+  }
+}
+
+### Test MCP Prompts/Get - API Documentation
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetApiDocumentationPrompt",
+    "arguments": {
+      "format": "markdown"
+    }
+  }
+}
+
+### Test MCP Prompts/Get - Data Analysis
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 6,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetDataAnalysisPrompt",
+    "arguments": {
+      "data_type": "numbers",
+      "analysis_goal": "find statistical trends"
+    }
+  }
+}
+
+### Test MCP Prompts/Get - Code Review
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 7,
+  "method": "prompts/get",
+  "params": {
+    "name": "GetCodeReviewPrompt",
+    "arguments": {
+      "code": "public void Process() { var x = 1; }",
+      "language": "csharp"
+    }
+  }
+}

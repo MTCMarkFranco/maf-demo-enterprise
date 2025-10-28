@@ -1,0 +1,21 @@
+{
+  "name": "troubleshooting_guide",
+  "title": "Server Troubleshooting Assistant",
+  "description": "Provides step-by-step troubleshooting guidance based on server status and symptoms",
+  "arguments": [
+    {
+      "name": "symptom",
+      "description": "The issue being experienced (e.g., 'slow response', 'errors', 'high memory')",
+      "required": true
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "I need help troubleshooting a server issue. The symptom is: {{symptom}}\n\nCurrent server status:\n{{server_status}}\n\nRecent server logs:\n{{server_logs}}\n\nPlease provide:\n1. Likely causes of this issue\n2. Step-by-step troubleshooting steps\n3. Preventive measures for the future"
+      }
+    }
+  ]
+}

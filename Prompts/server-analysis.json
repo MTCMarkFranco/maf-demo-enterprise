@@ -1,0 +1,21 @@
+{
+  "name": "server_analysis",
+  "title": "Analyze Server Logs",
+  "description": "Analyzes recent server logs to identify patterns, errors, and insights",
+  "arguments": [
+    {
+      "name": "focus",
+      "description": "What aspect to focus on: 'errors', 'performance', 'patterns', or 'all'",
+      "required": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Please analyze the server logs and provide insights. {{#if focus}}Focus specifically on: {{focus}}.{{/if}}\n\nHere are the current server logs:\n\n{{server_logs}}\n\nProvide a summary of:\n1. Key patterns or trends\n2. Any errors or warnings\n3. Recommendations for improvements"
+      }
+    }
+  ]
+}

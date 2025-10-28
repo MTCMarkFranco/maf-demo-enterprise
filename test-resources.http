@@ -1,0 +1,35 @@
+### Test MCP Resources/List
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "resources/list"
+}
+
+### Test MCP Resources/Read - Server Logs
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "resources/read",
+  "params": {
+    "uri": "logs://server/current"
+  }
+}
+
+### Test MCP Resources/Subscribe
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "resources/subscribe",
+  "params": {
+    "uri": "logs://server/current"
+  }
+}

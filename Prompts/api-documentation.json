@@ -1,0 +1,21 @@
+{
+  "name": "api_documentation",
+  "title": "Generate API Documentation",
+  "description": "Creates comprehensive API documentation for the MCP server endpoints",
+  "arguments": [
+    {
+      "name": "format",
+      "description": "Documentation format: 'markdown', 'openapi', or 'html'",
+      "required": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Generate comprehensive API documentation for this MCP server{{#if format}} in {{format}} format{{/if}}.\n\nInclude:\n1. Overview of all available tools\n2. Tool parameters and return types\n3. Example usage for each tool\n4. Available resources and their URIs\n5. Authentication requirements (if any)\n\nAvailable Tools:\n- Echo: Returns the input message\n- GetServerTime: Returns current UTC time\n- Add: Calculates sum of two numbers\n- FormatText: Formats text with case options\n- AddLogEntry: Adds custom log entries\n- GenerateUuid: Generates unique identifiers\n- GetSystemInfo: Returns system information\n- CalculateStatistics: Computes statistical analysis\n- ValidateJson: Validates JSON structure\n- GeneratePassword: Creates secure passwords\n\nAvailable Resources:\n- logs://server/current (Server Logs)\n- status://server/info (Server Status)"
+      }
+    }
+  ]
+}

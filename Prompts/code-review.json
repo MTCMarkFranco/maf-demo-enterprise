@@ -1,0 +1,26 @@
+{
+  "name": "code_review",
+  "title": "Review Code Quality",
+  "description": "Performs code review focusing on best practices, security, and maintainability",
+  "arguments": [
+    {
+      "name": "code",
+      "description": "The code snippet to review",
+      "required": true
+    },
+    {
+      "name": "language",
+      "description": "Programming language (e.g., 'csharp', 'python', 'javascript')",
+      "required": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Please review the following{{#if language}} {{language}}{{/if}} code:\n\n```{{#if language}}{{language}}{{/if}}\n{{code}}\n```\n\nProvide feedback on:\n1. Code quality and readability\n2. Potential bugs or issues\n3. Security concerns\n4. Performance optimization opportunities\n5. Best practices and conventions\n6. Suggested improvements"
+      }
+    }
+  ]
+}
